@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "sokakikodds",
+  "private_key_id": "c480360f81108677831baf0faa8a19cecfc4815d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDFxZjHL5fv3PmE\n8Na5F54FQVPBzc2j4IC3f48/B8JhaRJMWEjuRPXBYj/YcX09LFc3hhX58Vk388fo\nB/eOzo/judQnNWsO/ZbpBsbPGZuoZpejhtVYUV3qdspE42V+Savi5QzjiS0sRAqb\n2+ncsn0Mj0oCQyw8P07iGXYjNhBlnfejqeR0XXnlFoJkZ3ndk7t/Fo2NDsfjLZ2l\nZnAdS2171n2UUzMGvv9QIv53ByOYoQFSQGXvrNlYkKe0fVCz8hRvsMnp0iy2zi9h\nGeVxMl7GxcY3QmZK/5lWn3pZC5IOBmnM5v6svMDbp7RLi7QXDp4Xh402o09QcdQU\nhgpty9PxAgMBAAECggEALtTFQmdp+EXQfRMlmWM3C0IGohYIe6WB/VGymyeMdxIR\nH+xo6qkAM7h+61MmZ5msFm0FH7AvowDyRaa7T4Do0DE1BErRLNXOSiRNaAWFlzkh\n77pSIy1zSn2yFGFva1npHpuD845MWNbM107aICVQ2KxGh2YeH68TEBWc5KYc+F6m\n0FQQdH9lbuZ/vMs9ImOP33JvuFZcGW92UuJJI1Mi37HezrncpWMWjEUbKLWm3jgr\np4jadKGSXU8wMejm3AWlv2bgJJoOkiVREUgTa0GUaNNBgrZgRXAn8TSarm/edqQu\n3e6bYj6UcQo7sDZGNu39aDooI8YOc/GDnJPblhYcFQKBgQDiPIWsIDTBdCXUQUnr\nf6G8gVSLp39A7JOtEwNC+B2dLT6+CMSvaDSJcVlWzCy83nVTN0N3uOOM1nho+tcb\nyU9UKMgCXldHToEgGwmmYByeBYZBA8CMToacZeyoYZEsgjQ5uMnr7lksvz5YtJAp\nT2e2PZUyMmQ1P/7n9mU4a19O/QKBgQDfymjC1n1Sfnn0eeTbF7rvjgc9NVSpYb4y\nu3YJBVpy9knxqK+nJu52GGXnXLbAc7kbpiU+Qw8cWX0OpC+l/JiJFpX552bVfDrx\nfxi8BRA7dHnwqoIlA44G2kNQ7+SmcSPjm9DOYtG+xKL7v3b+EGz0A4H8XNksHouh\n+FHJWqE9BQKBgQCIr+BjeqHlL/ObJkcvDdH+PnWCWxS7eTRQIWibEaVyzV9XGZ0c\nDW2QjPdZRcrR4eYo/P66Wu7ArOPbKZLFqv9O7cTKCY3Z+0hwyWUvLGqd3uCab1Xq\nb5dM7xfpM+muZox/Q3JcJYmjS3izx4RCMUOMC/EUfvWkZqHwLCJD0DupUQKBgQDX\nDkj8K2jFVLtXn6e4j6ZZvO/h9xUDrOU9FX6JjrZr0Zgffc5G4Be6LxoGasdITCzv\nkAssOP8VbD3MSyVq6kGfQ7AeNixRLY/rMQsQ7AC8UeM4znJApZjfpvGXnuDovcMS\nYFMZckdDfu1s5YKxBhHdsF1CqesdBcGDhgD6cXiPDQKBgQCPZlZWaA1JD+UuhuSf\niWJZJdmOdxjHkUqSU+cFxmKFGVpKYi2MRYMZaemikCxE0SKoCP7Sr+wI/kVJuciw\n6aEtdrftrZJPQsNA5Ujef4W/A96e9tiztwrPPDOUO+osGW8ZQba/n+oYDN9SsImx\naBtwxQYhf8N0oGZgLih2Es8V2g==\n-----END PRIVATE KEY-----\n",
+  "client_email": "sheetsservice@sokakikodds.iam.gserviceaccount.com",
+  "client_id": "101927459115155229143",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sheetsservice%40sokakikodds.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
